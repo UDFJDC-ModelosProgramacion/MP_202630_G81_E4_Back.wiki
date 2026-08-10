@@ -1,4 +1,4 @@
-Nombre equipo: Code Vibers
+Nombre equipo: Vibe Coders
 
 Andersson Duván Marín Zarta 20212020059
 Juan David Parrado Hernández 20251020065
@@ -9,13 +9,14 @@ Johan Sebastián Candia Marín
 
 Reglas:
 
-1. Cumplir con los horarios pactados para entregar, reuniones y revisiones de los avances del proyecto. 
-2. Estar pendientes de los canales de comunicación.
-3. Cumplir con el rol establecido y responsabilidades establecidas.
-4. Avisar con anterioridad cualquier dificultad que se presente.
-5. Garantizar y verificar la calidad del trabajo según requerimientos.
-6. Todo avance debe ser verificado y avalado por todos los integrantes del grupo.
-
+1. Cumplir con las fechas establecidas para la entrega de actividades, reuniones y revisiones de los avances del proyecto.
+2. Estar atentos a los canales de comunicación establecidos por el equipo y responder oportunamente a los mensajes relacionados con el proyecto.
+3. Cumplir con los roles y responsabilidades asignados, entregando las tareas dentro de los tiempos acordados.
+4. Avisar con anticipación cualquier dificultad que pueda afectar el desarrollo o cumplimiento de una tarea.
+5. Revisar y garantizar la calidad del trabajo realizado, verificando que cumpla con los requerimientos establecidos.
+6. Todo avance significativo del proyecto deberá ser compartido, revisado y avalado por todos los integrantes antes de considerarse definitivo.
+7. Participar activamente en las reuniones programadas, aportando ideas y cumpliendo los acuerdos establecidos.
+8. Mantener una comunicación respetuosa y fomentar el trabajo colaborativo entre todos los integrantes del equipo.
 
 LIDER:
 Andersson Duván Marín Zarta 20212020059
