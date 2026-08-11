@@ -11,3 +11,4 @@
 
 
 ### Johan Sebastián Candia Marín 20251020139
+[Diagrama UML Individual - Modelos C1.pdf](https://github.com/user-attachments/files/30920397/Diagrama.UML.Individual.-.Modelos.C1.pdf)
