@@ -1,10 +1,10 @@
 Nombre equipo: Vibe Coders
 
-Andersson Duván Marín Zarta 20212020059
-Juan David Parrado Hernández 20251020065
-Hugo Andrés Gámez Segura 20242020225
-Sergio Steven Vanegas Cuervo 20232020076
-Johan Sebastián Candia Marín 
+Andersson Duván Marín Zarta 20212020059,
+Juan David Parrado Hernández 20251020065,
+Hugo Andrés Gámez Segura 20242020225,
+Sergio Steven Vanegas Cuervo 20232020076,
+Johan Sebastián Candia Marín 20251020139.
 
 
 Reglas:
