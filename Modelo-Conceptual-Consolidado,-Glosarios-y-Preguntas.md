@@ -1,6 +1,5 @@
 ## 1. Consolidated Conceptual Model
-<img width="1377" height="1124" alt="image" src="https://github.com/user-attachments/assets/dbc35eca-3476-4e56-81a7-66236872fd0c" />
-
+<img width="1377" height="1124" alt="WhatsApp Image 2026-08-10 at 22 31 59" src="https://github.com/user-attachments/assets/15f96291-1b40-48d3-8673-1b3643d5a253" />
 ## 2. Glossary of Classes
 
 | Class | Purpose |
