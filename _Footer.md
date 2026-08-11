@@ -1,0 +1,1 @@
+[Modelo Conceptual Consolidado, Glosarios y Preguntas](https://github.com/UDFJDC-ModelosProgramacion/MP_202630_G81_E4_Back/wiki/Modelo-Conceptual-Consolidado,-Glosarios-y-Preguntas)
