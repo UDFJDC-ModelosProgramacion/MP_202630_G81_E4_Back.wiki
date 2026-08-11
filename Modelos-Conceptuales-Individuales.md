@@ -7,7 +7,7 @@
 ### Sergio Steven Vanegas Cuervo 20232020076
 <img width="861" height="705" alt="Modelo(Individual)" src="https://github.com/user-attachments/assets/8209f9dc-38bb-4476-b94b-56bae661679b" />
 
-### Hugo Andrés Gámez Segura 20242020225
+### Hugo Andrés Gomez Segura 20242020225
 <img width="871" height="799" alt="image" src="https://github.com/user-attachments/assets/df92e228-2d8d-40dc-be31-546d59503765" />
 
 ### Johan Sebastián Candia Marín 20251020139
