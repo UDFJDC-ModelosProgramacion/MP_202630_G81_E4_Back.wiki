@@ -1,5 +1,6 @@
 ### Modelo Conceptual Consolidado
-<img width="2000" height="800" alt="image" src="https://github.com/user-attachments/assets/7abdd80e-fc49-4980-8140-e2a79edfa72e" />
+<img width="2136" height="1344" alt="Proyecto" src="https://github.com/user-attachments/assets/9a970516-4a8e-4d13-81da-d400617e5d9a" />
+
 
 ### Incorporación del patrón Strategy
 
