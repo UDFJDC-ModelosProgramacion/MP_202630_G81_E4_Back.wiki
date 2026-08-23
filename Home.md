@@ -9,3 +9,5 @@ Welcome to the MP_202630_G81_E4_Back wiki!
 [Modelos Conceptuales por Parejas](https://github.com/UDFJDC-ModelosProgramacion/MP_202630_G81_E4_Back/wiki/Modelos-Conceptuales-por-Parejas)
 
 [Patron Strategy](https://github.com/UDFJDC-ModelosProgramacion/MP_202630_G81_E4_Back/wiki/Incorporaci%C3%B3n-del-Patr%C3%B3n-Strategy-al-Modelo-Conceptual-Consolidado)
+
+[Patron Observer](https://github.com/UDFJDC-ModelosProgramacion/MP_202630_G81_E4_Back/wiki/Incorporaci%C3%B3n-del-patr%C3%B3n-Observer-al-proyecto)
