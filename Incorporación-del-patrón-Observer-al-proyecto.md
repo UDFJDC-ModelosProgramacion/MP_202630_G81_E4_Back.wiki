@@ -1,5 +1,3 @@
-<html>
-<body>
 <h2>Justificación: ¿por qué <code>Pet</code> como Subject?</h2>
 <p>Dentro del dominio, el cambio de estado de una mascota (<code>updateStatus()</code>) es el evento que impacta a <strong>más actores distintos al mismo tiempo</strong>: disponible → en proceso de solicitud → en período de prueba → adoptada → devuelta. Cada una de estas transiciones interesa a partes distintas del sistema:</p>
 <ul>
@@ -50,8 +48,31 @@ NotificationObserver | Traduce el evento en una Notification y la envía vía No
 
 <p><strong>Nota:</strong> <code>Adopter</code> no implementa <code>Observer</code> directamente, aunque también le interesa el cambio de estado de una mascota. Como <code>Adopter</code> hereda de <code>User</code>, y el canal de notificaciones ya está diseñado para enviar mensajes a cualquier <code>User</code> (<code>NotificationStrategy.sendMessage(p1: string, p2: User)</code>), agregarlo como Observer directo sería redundante: el mismo evento le llegaría dos veces (una como Observer, otra como destinatario de la <code>Notification</code>).</p>
 <p><code>Veterinarian</code> <strong>también hereda de <code>User</code></strong>, por lo que igualmente podría recibir avisos por ese mismo canal. Sin embargo, sí se mantiene como Observer directo porque su reacción ante el evento no es solo "enterarse" — ejecuta lógica de dominio propia (activar el seguimiento post-adopción, actualizar el registro de vacunación), igual que <code>Shelter</code>. El criterio para decidir si una clase debe ser Observer directo es si necesita <strong>ejecutar una acción sobre el sistema</strong>, no solo recibir un aviso; si solo necesita enterarse, basta con el canal de <code>Notification</code> ya existente.</p>
-<h2>Diagrama de clases actualizado (Mermaid)</h2>
-<img width="2340" height="1385" alt="Proyecto" src="https://github.com/user-attachments/assets/dca54fff-b933-4f29-bab7-c0e6d45d5991" />
+<h2>Comunicación entre usuarios: <code>Communication</code>, <code>Notification</code> y <code>Message</code></h2>
+<p>El sistema necesita dos tipos de comunicación con propósitos distintos: avisos automáticos generados por eventos del dominio, y mensajería directa entre usuarios (por ejemplo, un <code>Adopter</code> coordinando una visita con un <code>Shelter</code>). Ambos comparten la misma estructura base — un identificador, contenido, fecha y estado de lectura — por lo que se extrajo a una superclase abstracta común:</p>
+<pre><code>&lt;&lt;abstract&gt;&gt; Communication
++ Id : string
++ content : string
++ date : string
++ read : boolean
+
++ markAsRead()
++ send()
+</code></pre>
+<p><strong><code>Notification extends Communication</code></strong>: conserva su rol original — es la única que conoce <code>NotificationStrategy</code> y puede despachar por email, SMS o push. Su <code>send()</code> sobreescribe el de <code>Communication</code> delegando en la estrategia configurada.</p>
+<p><strong><code>Message extends Communication</code></strong>: cubre exclusivamente la mensajería dentro de la plataforma entre dos <code>User</code> (por ejemplo, resolver dudas sobre una mascota o coordinar una visita). No conoce <code>NotificationStrategy</code> ni ningún canal externo — su <code>send()</code> entrega el mensaje directamente en el sistema.</p>
+<h3>Relaciones de <code>Message</code></h3>
+<ul>
+<li><code>User</code> "1" —— "*" <code>Message</code> : <strong>envía</strong> (rol remitente)</li>
+<li><code>User</code> "1" —— "*" <code>Message</code> : <strong>recibe</strong> (rol destinatario)</li>
+<li><code>Pet</code> "0..1" —— "*" <code>Message</code> : <strong>sobre</strong> — un mensaje puede referirse a una mascota puntual, o no tener ninguna asociada si es un contacto general con el shelter</li>
+<li><code>Message</code> "1" —— "0..1" <code>Notification</code> : <strong>genera</strong> — cuando llega un mensaje nuevo, el sistema puede generar una <code>Notification</code> para avisar al destinatario por su canal preferido, reutilizando el mecanismo de <code>NotificationStrategy</code> ya existente, sin que <code>Message</code> tenga que conocerlo directamente</li>
+</ul>
+<p>Con esta separación, <code>Notification</code> y <code>Message</code> quedan claramente diferenciadas por lo que cada una agrega sobre la base común: una sabe hablar con canales externos, la otra sabe quién le habla a quién dentro de la plataforma — y ambas comparten estructura sin duplicar código.</p>
+<h2>Diagrama de clases</h2>
+
+<img width="2340" height="1386" alt="Proyecto" src="https://github.com/user-attachments/assets/c94fb583-fab6-4725-b082-e213433010e6" />
+
 
 <h2>Flujo del evento</h2>
 <ol>
@@ -66,6 +87,4 @@ NotificationObserver | Traduce el evento en una Notification y la envía vía No
 <li><code>AdoptionRequest</code> como Subject, para notificar directamente cambios de estado de una solicitud.</li>
 <li><code>ShelterEvent</code> como Subject, para avisar a usuarios interesados en el calendario de un refugio cuando se crea o modifica un evento.</li>
 </ul>
-<p>Los observadores existentes (<code>Shelter</code>, <code>Adopter</code>, <code>NotificationObserver</code>, etc.) podrían reutilizarse tal cual, ya que su <code>update(subject, eventType)</code> no depende del tipo concreto de Subject. Se dejan como trabajo futuro para no ampliar el alcance de esta entrega.</p></body></html><!--EndFragment-->
-</body>
-</html>
+<p>Los observadores existentes (<code>Shelter</code>, <code>Adopter</code>, <code>NotificationObserver</code>, etc.) podrían reutilizarse tal cual, ya que su <code>update(subject, eventType)</code> no depende del tipo concreto de Subject. Se dejan como trabajo futuro para no ampliar el alcance de esta entrega.</p>
