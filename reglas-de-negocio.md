@@ -13,8 +13,8 @@
 | FollowUpEntity | UpdateFollowUp | 1. No se puede modificar la fecha ni reprogramar (schedule) un FollowUp cuyo chequeo ya fue registrado. | Hugo Andres Gomez Segura |
 | FollowUpEntity | DeleteFollowUp | 1. No se puede eliminar un FollowUp que ya tenga notas registradas (se perdería el historial médico/de seguimiento). | Hugo Andres Gomez Segura |
 | NotificationEntity | CreateNotification | 1. No se puede crear una Notification sin contenido.<br>2. No se puede crear una Notification sin definir el canal (estrategia). | Sergio Steven Vanegas Cuervo |
-| NotificationEntity | UpdateNotification | 1. Una Notification solo puede marcarse como leída por el usuario receptor. | Sergio Steven Vanegas Cuervo |
-| NotificationEntity | DeleteNotification | 1. Una Notification solo puede ser eliminada por el usuario receptor.<br>2. La Notification debe estar marcada como leída para poder eliminarse. | Sergio Steven Vanegas Cuervo |
+| NotificationEntity | UpdateNotification | 1. La Notification a eliminar debe existir.<br>2. Una Notification solo puede marcarse como leída por el usuario receptor. | Sergio Steven Vanegas Cuervo |
+| NotificationEntity | DeleteNotification | 1. Debe existir la Notification para poder eliminarse.<br>2. Una Notification solo puede ser eliminada por el usuario receptor.<br>3. La Notification debe estar marcada como leída para poder eliminarse. | Sergio Steven Vanegas Cuervo |
 | ReturnEntity | CreateReturn | 1. No puede crearse un Return sin un TrialRequest existente.<br>2. No puede crearse un Return sin una descripción.<br>3. No puede crearse un Return sin un tipo válido. | Sergio Steven Vanegas Cuervo |
 | ReviewEntity | CreateReview | 1. No se puede crear una Review sin una calificación.<br>2. No se puede crear una Review sin un comentario.<br>3. Debe haber una adopción relacionada para poder crear una Review. | Sergio Steven Vanegas Cuervo |
 | ReviewEntity | UpdateReview | 1. Debe existir la Review para poder modificarse.<br>2. La Review solo puede ser modificada por el Adopter que la creó. | Sergio Steven Vanegas Cuervo |
