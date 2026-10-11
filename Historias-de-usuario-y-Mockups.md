@@ -171,7 +171,35 @@
 -->
 
 <!-- ===================== HU01 · Detalla: Andersson Marín ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU01 -->
+<h2 id="hu01">HU01 - Consultar mascotas disponibles</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU01 - Consultar mascotas disponibles</td>
+      <td>Como adoptante quiero consultar las mascotas disponibles para encontrar una mascota que pueda adoptar</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+            <li>El adoptante puede ver la lista de mascotas disponibles para adopción.</li>
+            <li>Solo se muestran mascotas con estado de adopción "Disponible"; las adoptadas o con estado de salud "Enfermo" o "En tratamiento" no aparecen como disponibles.</li>
+            <li>Cada mascota muestra su nombre, especie, raza, edad, peso y refugio.</li>
+            <li>Se puede filtrar la lista por especie, raza o refugio.</li>
+            <li>Se puede consultar el detalle de una mascota específica.</li>
+            <li>Si no hay mascotas que cumplan los filtros, se informa que no se encontraron resultados.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td><img src="HU01_mockup.png" alt="Mockup HU01" width="700"></td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- ===================== HU02 · Detalla: Sebastian Candia ===================== -->
 <!-- PENDIENTE: pegar aquí el bloque de HU02 -->
