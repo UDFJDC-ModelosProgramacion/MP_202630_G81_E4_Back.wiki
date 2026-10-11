@@ -93,8 +93,6 @@
       <td>Gestionar información del adoptante</td>
       <td>Como adoptante quiero registrar y actualizar mis datos personales para mantener actualizada mi información en el sistema</td>
       <td>Sebastian Candia</td>
-<img width="1800" height="1248" alt="HU01_mockup" src="https://github.com/user-attachments/assets/86935fe7-8ac9-49a7-a8b6-afd6c38f8b02" />
-
       <td>Andersson Marín</td>
     </tr>
     <tr>
@@ -198,7 +196,7 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img src="HU01_mockup.png" alt="Mockup HU01" width="700"></td>
+      <td><img src="https://github.com/user-attachments/assets/86935fe7-8ac9-49a7-a8b6-afd6c38f8b02" alt="Mockup HU01" width="700"></td>
     </tr>
   </tbody>
 </table>
@@ -225,13 +223,100 @@
 <!-- PENDIENTE: pegar aquí el bloque de HU08 -->
 
 <!-- ===================== HU09 · Detalla: Andersson Marín ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU09 -->
+<h2 id="hu09">HU09 - Consultar historial médico</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU09 - Consultar historial médico</td>
+      <td>Como usuario quiero consultar el historial médico de una mascota para conocer su información de salud</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+            <li>El usuario puede consultar el historial médico de una mascota existente.</li>
+            <li>Si la mascota indicada no existe, se informa que no fue encontrada.</li>
+            <li>El historial muestra si la mascota está esterilizada, sus enfermedades registradas y el tratamiento asociado.</li>
+            <li>Si la mascota aún no tiene historial médico, se informa que no existe.</li>
+            <li>El usuario solo puede consultar el historial, no modificarlo.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td><img src="https://github.com/user-attachments/assets/78b8ebd6-ea03-4654-a2d0-435eff838c06" alt="Mockup HU09" width="700"></td>
+    </tr>
+  </tbody>
+</table>
+
 
 <!-- ===================== HU10 · Detalla: Andersson Marín ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU10 -->
+<h2 id="hu10">HU10 - Gestionar historial médico</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU10 - Gestionar historial médico</td>
+      <td>Como veterinario quiero registrar y actualizar el historial médico de una mascota para mantener actualizada su información de salud</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+            <li>El veterinario puede registrar el historial médico de una mascota existente.</li>
+            <li>Si la mascota indicada no existe, no se registra y se informa que la mascota no fue encontrada.</li>
+            <li>Cada mascota tiene un único historial médico; si ya existe, no se crea otro y se informa que debe actualizarse.</li>
+            <li>El campo "esterilizado" es obligatorio y no puede ser nulo.</li>
+            <li>Se pueden actualizar los datos de un historial ya registrado.</li>
+            <li>Una mascota esterilizada no puede pasar a no esterilizada.</li>
+            <li>Si se agrega una nueva enfermedad, el tratamiento es obligatorio; si falta, no se guarda y se informa.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td><img src="https://github.com/user-attachments/assets/bc076340-cb2b-4a7c-a589-eb3a0485a5b0" alt="Mockup HU10" width="700"></td>
+    </tr>
+  </tbody>
+</table>
+
 
 <!-- ===================== HU11 · Detalla: Andersson Marín ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU11 -->
+<h2 id="hu11">HU11 - Registrar evento de mascota</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU11 - Registrar evento de mascota</td>
+      <td>Como responsable del refugio quiero registrar eventos relacionados con una mascota para mantener un historial de situaciones importantes</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+            <li>El responsable del refugio puede registrar un evento asociado a una mascota existente.</li>
+            <li>Si falta alguno de los datos obligatorios (tipo, fecha o descripción), no se registra y se informa cuál falta.</li>
+            <li>Si el tipo es reporte médico o incidente, la fecha no puede ser futura.</li>
+            <li>No se pueden asociar eventos a una mascota con estado de salud "Fallecido".</li>
+            <li>Si la mascota indicada no existe, el evento no se registra y se informa que la mascota no fue encontrada.</li>
+            <li>Se puede consultar la lista de eventos de una mascota.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td><img src="https://github.com/user-attachments/assets/55cd9f04-7b96-4234-b781-d7e1527aa3fb" alt="Mockup HU11" width="700"></td>
+    </tr>
+  </tbody>
+</table>
+
 
 <!-- ===================== HU12 · Detalla: Sebastian Candia ===================== -->
 <!-- PENDIENTE: pegar aquí el bloque de HU12 -->
