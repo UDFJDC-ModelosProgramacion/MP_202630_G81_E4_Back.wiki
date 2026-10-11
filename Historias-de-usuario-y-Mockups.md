@@ -266,10 +266,12 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img width="2000" height="1080" alt="Mockup_HU04" src="https://github.com/user-attachments/assets/b1a55aa3-dc67-42df-be8a-c5a15c9af3d0" /> alt="Mockup HU04" width="700"></td>
+      <td><img width="2000" height="1080" alt="image" src="https://github.com/user-attachments/assets/2f9c1a7a-1b5d-4fa3-90a8-6bb49c86c7ef" />
     </tr>
   </tbody>
 </table>
+
+
 
 <!-- ===================== HU05 · Detalla: Hugo Gómez ===================== -->
 <h2 id="hu05">HU05 - Solicitar periodo de prueba</h2>
