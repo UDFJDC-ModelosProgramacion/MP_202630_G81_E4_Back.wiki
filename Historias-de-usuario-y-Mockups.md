@@ -299,7 +299,7 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img src="URL_IMAGEN_HU05" alt="Mockup HU05" width="700"></td>
+      <td><img src="https://github.com/user-attachments/assets/55a2c932-e8fa-40b5-8cf5-87d4124120ec" />
     </tr>
   </tbody>
 </table>
@@ -330,7 +330,7 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img src="URL_IMAGEN_HU06" alt="Mockup HU06" width="700"></td>
+      <td><img width="2000" height="1080" alt="image" src="https://github.com/user-attachments/assets/9172113d-f309-44b9-9f26-5604b8ffccd3" />
     </tr>
   </tbody>
 </table>
