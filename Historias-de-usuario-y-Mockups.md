@@ -330,7 +330,7 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img width="2000" height="1080" alt="image" src="https://github.com/user-attachments/assets/9172113d-f309-44b9-9f26-5604b8ffccd3" />
+      <td><img src="https://github.com/user-attachments/assets/9172113d-f309-44b9-9f26-5604b8ffccd3" />
     </tr>
   </tbody>
 </table>
