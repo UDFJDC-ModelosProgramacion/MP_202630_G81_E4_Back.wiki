@@ -500,7 +500,7 @@
     <tr>
       <td>Mockup</td>
       <td>
-<img width="1200" height="760" alt="image" src="https://github.com/user-attachments/assets/3cd8f3ce-9889-421e-ab37-ddc2dbffd2fc" />
+<img  src="https://github.com/user-attachments/assets/3cd8f3ce-9889-421e-ab37-ddc2dbffd2fc" />
 </td>
     </tr>
   </tbody>
@@ -533,7 +533,7 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img width="1200" height="760" alt="image" src="https://github.com/user-attachments/assets/8ae6dca0-0574-479b-941b-1c1d660222c8" /></td>
+      <td><img  src="https://github.com/user-attachments/assets/8ae6dca0-0574-479b-941b-1c1d660222c8" /></td>
     </tr>
   </tbody>
 </table>
