@@ -266,7 +266,8 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img width="2000" height="1080" alt="Mockup_HU04" src="https://github.com/user-attachments/assets/3103ccea-6189-485e-9fbc-8efb8339ceaa" 
+      <td><img width="2000" height="1080" alt="Mockup_HU04" src="https://github.com/user-attachments/assets/b1a55aa3-dc67-42df-be8a-c5a15c9af3d0" /> alt="Mockup HU04" width="700"></td>
+    </tr>
   </tbody>
 </table>
 
