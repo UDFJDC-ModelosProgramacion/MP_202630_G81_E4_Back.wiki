@@ -266,7 +266,7 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img width="2000" height="1080" alt="image" src="https://github.com/user-attachments/assets/2f9c1a7a-1b5d-4fa3-90a8-6bb49c86c7ef" />
+      <td><img  src="https://github.com/user-attachments/assets/2f9c1a7a-1b5d-4fa3-90a8-6bb49c86c7ef" />
     </tr>
   </tbody>
 </table>
