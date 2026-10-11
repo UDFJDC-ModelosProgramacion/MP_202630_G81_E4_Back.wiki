@@ -1,4 +1,4 @@
-<h1>Definición de las historias de usuario</h1>
+![alt](url)<h1>Definición de las historias de usuario</h1>
 
 <table>
   <thead>
@@ -231,8 +231,8 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img src="
-<img width="2000" height="1080" alt="Mockup_HU03" src="https://github.com/user-attachments/assets/a2e45697-6860-430f-95bd-f1ffe048bd66" />
+      <td><img src="https://github.com/user-attachments/assets/896a2f6f-b5db-4d63-9c09-a21e419550d2"
+
  " alt="Mockup HU03" width="700"></td>
     </tr>
   </tbody>
