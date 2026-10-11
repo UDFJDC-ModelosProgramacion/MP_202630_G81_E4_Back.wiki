@@ -93,6 +93,8 @@
       <td>Gestionar información del adoptante</td>
       <td>Como adoptante quiero registrar y actualizar mis datos personales para mantener actualizada mi información en el sistema</td>
       <td>Sebastian Candia</td>
+<img width="1800" height="1248" alt="HU01_mockup" src="https://github.com/user-attachments/assets/86935fe7-8ac9-49a7-a8b6-afd6c38f8b02" />
+
       <td>Andersson Marín</td>
     </tr>
     <tr>
