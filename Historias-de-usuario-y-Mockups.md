@@ -205,16 +205,131 @@
 <!-- PENDIENTE: pegar aquí el bloque de HU02 -->
 
 <!-- ===================== HU03 · Detalla: Hugo Gómez ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU03 -->
+<h2 id="hu03">HU03 - Gestionar solicitud de adopción</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU03 - Gestionar solicitud de adopción</td>
+      <td>Como responsable del refugio quiero aprobar, cancelar o actualizar una solicitud de adopción para gestionar correctamente el proceso de adopción</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+            <li>El responsable del refugio puede ver la lista de solicitudes de adopción con su adoptante, mascota, fecha y estado (PENDIENTE, APROBADO o CANCELADO).</li>
+            <li>Para registrar una solicitud el adoptante y la mascota deben ser válidos, la fecha de solicitud es obligatoria y la mascota no puede estar ya adoptada.</li>
+            <li>Un adoptante no puede tener más de una solicitud pendiente para la misma mascota.</li>
+            <li>El responsable puede aprobar, cancelar o actualizar una solicitud; no se puede aprobar si el adoptante ya tiene una adopción activa.</li>
+            <li>Una solicitud cancelada no se puede modificar.</li>
+            <li>Una solicitud ya aprobada, que generó una adopción, no se puede eliminar.</li>
+            <li>Si la solicitud consultada, actualizada o eliminada no existe, se informa que no fue encontrada.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td><img src="URL_IMAGEN_HU03" alt="Mockup HU03" width="700"></td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- ===================== HU04 · Detalla: Hugo Gómez ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU04 -->
+<h2 id="hu04">HU04 - Registrar adopción</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU04 - Registrar adopción</td>
+      <td>Como responsable del refugio quiero registrar una adopción aprobada para formalizar la entrega de una mascota</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+            <li>Solo se puede registrar una adopción si existe una solicitud de adopción APROBADA para ese adoptante y esa mascota.</li>
+            <li>El adoptante y la mascota deben ser válidos.</li>
+            <li>Una mascota no puede tener más de una adopción activa.</li>
+            <li>No se puede registrar la adopción si el adoptante tiene un periodo de prueba activo para esa mascota.</li>
+            <li>Para confirmar una adopción como ACTIVA debe existir un seguimiento inicial programado.</li>
+            <li>Una adopción finalizada no puede cambiar de estado.</li>
+            <li>No se puede eliminar una adopción que tenga seguimientos con notas registradas.</li>
+            <li>Si la adopción no existe, se informa que no fue encontrada.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td><img src="URL_IMAGEN_HU04" alt="Mockup HU04" width="700"></td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- ===================== HU05 · Detalla: Hugo Gómez ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU05 -->
+<h2 id="hu05">HU05 - Solicitar periodo de prueba</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU05 - Solicitar periodo de prueba</td>
+      <td>Como adoptante quiero solicitar un periodo de prueba para una mascota para evaluar la convivencia antes de formalizar una adopción</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+            <li>El adoptante puede solicitar un periodo de prueba indicando la mascota, el refugio, la fecha y una descripción.</li>
+            <li>El adoptante debe ser válido y la fecha es obligatoria; si se indica una mascota, esta debe existir.</li>
+            <li>Un adoptante solo puede tener un periodo de prueba activo a la vez.</li>
+            <li>No se puede solicitar un periodo de prueba para una mascota que ya fue adoptada.</li>
+            <li>Una mascota no puede estar en periodo de prueba activo con otro adoptante.</li>
+            <li>Si la solicitud no cumple alguna regla, se informa al adoptante el motivo del rechazo.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td><img src="URL_IMAGEN_HU05" alt="Mockup HU05" width="700"></td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- ===================== HU06 · Detalla: Hugo Gómez ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU06 -->
+<h2 id="hu06">HU06 - Gestionar periodo de prueba</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU06 - Gestionar periodo de prueba</td>
+      <td>Como responsable del refugio quiero consultar, actualizar y finalizar solicitudes de prueba para administrar los periodos de prueba de las mascotas</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+            <li>El responsable puede ver la lista de solicitudes de prueba y consultar el detalle de cada una (adoptante, mascota, refugio, fecha, descripción y estado: ACTIVA, FINALIZADA o CANCELADA).</li>
+            <li>El responsable puede actualizar una solicitud de prueba activa y finalizarla.</li>
+            <li>Una solicitud finalizada o cancelada no se puede modificar.</li>
+            <li>No se puede eliminar una solicitud de prueba que ya tiene una devolución (Return) asociada.</li>
+            <li>Al finalizar el periodo de prueba, el adoptante queda habilitado para registrar la adopción de la mascota.</li>
+            <li>Si la solicitud no existe, se informa que no fue encontrada.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td><img src="URL_IMAGEN_HU06" alt="Mockup HU06" width="700"></td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- ===================== HU07 · Detalla: Juan David Parrado ===================== -->
 <!-- PENDIENTE: pegar aquí el bloque de HU07 -->
