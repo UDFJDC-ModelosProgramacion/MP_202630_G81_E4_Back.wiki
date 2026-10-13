@@ -363,7 +363,7 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img src="" alt="Mockup HU07" width="700" /></td>
+      <td><img src="https://github.com/user-attachments/assets/6cbd8d56-3028-47d7-85df-bbd667db1da0" alt="Mockup HU07" width="700" /></td>
     </tr>
   </tbody>
 </table>
@@ -394,7 +394,7 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img src="" alt="Mockup HU08" width="700" /></td>
+      <td><img src="https://github.com/user-attachments/assets/10d8afc3-de76-48cb-a1e6-3bfb4ca08309" alt="Mockup HU08" width="700" /></td>
     </tr>
   </tbody>
 </table>
@@ -526,7 +526,7 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img src="" alt="Mockup HU13" width="700" /></td>
+      <td><img src="https://github.com/user-attachments/assets/0943629b-4b82-445d-82a9-61e3915174f2" alt="Mockup HU13" width="700" /></td>
     </tr>
   </tbody>
 </table>
