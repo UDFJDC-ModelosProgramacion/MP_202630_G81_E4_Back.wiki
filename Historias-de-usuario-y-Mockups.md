@@ -336,10 +336,68 @@
 </table>
 
 <!-- ===================== HU07 · Detalla: Juan David Parrado ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU07 -->
+
+<h2 id="hu07">HU07 - Registrar seguimientos veterinarios</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU07 - Registrar seguimientos veterinarios</td>
+      <td>Como veterinario quiero registrar un seguimiento sobre una adopción activa para hacer seguimiento al estado de la mascota</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+            <li>El veterinario puede registrar y actualizar un seguimiento asociado a una adopción activa y a una mascota existente.</li>
+            <li>Para registrar el seguimiento, la adopción, la mascota y el veterinario asignado deben existir y ser válidos.</li>
+            <li>La fecha programada o de realización del seguimiento es obligatoria.</li>
+            <li>Permite programar el seguimiento inicial requerido para confirmar una adopción como ACTIVA.</li>
+            <li>El veterinario puede registrar y actualizar las notas u observaciones médicas sobre la evolución y adaptación de la mascota.</li>
+            <li>No se puede eliminar un seguimiento que comprometa la integridad de una adopción activa con notas registradas.</li>
+            <li>Si la adopción, la mascota o el seguimiento indicado no existe, se informa que no fue encontrado.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td><img src="" alt="Mockup HU07" width="700" /></td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- ===================== HU08 · Detalla: Juan David Parrado ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU08 -->
+
+<h2 id="hu08">HU08 - Consultar seguimientos veterinarios</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU08 - Consultar seguimientos veterinarios</td>
+      <td>Como veterinario quiero consultar los seguimientos realizados a una mascota para conocer su evolución durante la adopción</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+            <li>El veterinario puede consultar la lista de seguimientos realizados a una mascota o asociados a un proceso de adopción.</li>
+            <li>Cada registro de seguimiento muestra la fecha, la mascota, la adopción vinculada, el veterinario responsable y las notas u observaciones registradas.</li>
+            <li>Se puede consultar el detalle de un seguimiento veterinario específico por su identificador.</li>
+            <li>Si la mascota o el seguimiento consultado no existe, se informa que no fue encontrado.</li>
+            <li>Si la mascota aún no cuenta con seguimientos registrados, se muestra la lista vacía informando que no existen registros previos.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td><img src="" alt="Mockup HU08" width="700" /></td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- ===================== HU09 · Detalla: Andersson Marín ===================== -->
 <h2 id="hu09">HU09 - Consultar historial médico</h2>
@@ -441,7 +499,37 @@
 <!-- PENDIENTE: pegar aquí el bloque de HU12 -->
 
 <!-- ===================== HU13 · Detalla: Juan David Parrado ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU13 -->
+
+<h2 id="hu13">HU13 - Gestionar refugios</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU13 - Gestionar refugios</td>
+      <td>Como responsable del sistema quiero registrar, consultar, actualizar y eliminar refugios para mantener actualizada la información de los lugares donde se encuentran las mascotas</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+            <li>El responsable del sistema puede registrar un refugio indicando su NIT, nombre, ciudad, capacidad, descripción y recursos multimedia.</li>
+            <li>El NIT del refugio es obligatorio y único; no se permite registrar dos refugios con el mismo NIT.</li>
+            <li>La capacidad del refugio debe ser un valor numérico válido mayor a cero y los campos obligatorios no pueden ser nulos o vacíos.</li>
+            <li>Se puede consultar la lista completa de refugios registrados y el detalle de un refugio específico.</li>
+            <li>Se pueden actualizar los datos de un refugio existente validando las reglas de negocio.</li>
+            <li>Se puede eliminar un refugio registrado siempre que no viole restricciones de integridad con mascotas o procesos activos asociados.</li>
+            <li>Si el refugio consultado, actualizado o eliminado no existe, se informa que no fue encontrado.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td><img src="" alt="Mockup HU13" width="700" /></td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- ===================== HU14 · Detalla: Sergio Vanegas ===================== -->
 <h2 id="hu14">HU14 - Gestionar veterinarios</h2>
