@@ -228,8 +228,7 @@
     <tr>
       <td>Mockup</td>
       <td>
-<!-- PEGAR AQUI LA IMAGEN DEL MOCKUP --> 
-<img width="1163" height="701" alt="image" src="https://github.com/user-attachments/assets/484d0b91-b881-4726-91b6-2682527d4996" />
+<img width="1919" height="709" alt="image" src="https://github.com/user-attachments/assets/c8945eda-ce8d-4b44-ab58-b5e907b8d6a1" />
       </td>
     </tr>
   </tbody>
