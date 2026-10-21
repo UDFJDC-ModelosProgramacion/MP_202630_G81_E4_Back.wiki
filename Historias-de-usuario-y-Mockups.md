@@ -228,7 +228,7 @@
     <tr>
       <td>Mockup</td>
       <td>
-<img width="1919" height="709" alt="image" src="https://github.com/user-attachments/assets/c8945eda-ce8d-4b44-ab58-b5e907b8d6a1" />
+<img height="709" alt="image" src="https://github.com/user-attachments/assets/c8945eda-ce8d-4b44-ab58-b5e907b8d6a1" />
       </td>
     </tr>
   </tbody>
