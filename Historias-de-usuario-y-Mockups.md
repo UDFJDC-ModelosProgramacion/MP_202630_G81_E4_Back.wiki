@@ -227,7 +227,7 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td><img src="https://github.com/user-attachments/assets/c8945eda-ce8d-4b44-ab58-b5e907b8d6a1" />
+      <td><img src="https://github.com/user-attachments/assets/d5913904-f78a-4e41-adbb-bc8301c6a78e" />
       </td>
     </tr>
   </tbody>
