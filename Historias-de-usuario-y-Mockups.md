@@ -202,7 +202,38 @@
 </table>
 
 <!-- ===================== HU02 · Detalla: Sebastian Candia ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU02 -->
+<h2 id="hu02">HU02 - Registrar solicitud de adopción</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU02 - Registrar solicitud de adopción</td>
+      <td>Como adoptante quiero registrar una solicitud de adopción para poder adoptar una mascota</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+          <li>El adoptante puede registrar una solicitud de adopción indicando la mascota, la fecha de solicitud y una descripción.</li>
+          <li>El adoptante y la mascota deben ser válidos (existir en el sistema); si alguno no lo es, la solicitud no se registra y se informa el motivo.</li>
+          <li>La fecha de solicitud es obligatoria; si falta, la solicitud no se registra y se informa el motivo.</li>
+          <li>No se puede registrar una solicitud para una mascota que ya fue adoptada.</li>
+          <li>Un adoptante no puede tener más de una solicitud pendiente para la misma mascota.</li>
+          <li>Una solicitud registrada puede consultarse después con su adoptante, mascota, fecha y estado.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td>
+<!-- PEGAR AQUI LA IMAGEN DEL MOCKUP -->
+      </td>
+    </tr>
+  </tbody>
+</table>
+ 
 
 <!-- ===================== HU03 · Detalla: Hugo Gómez ===================== -->
 <h2 id="hu03">HU03 - Gestionar solicitud de adopción</h2>
@@ -496,8 +527,41 @@
 
 
 <!-- ===================== HU12 · Detalla: Sebastian Candia ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU12 -->
-
+<h2 id="hu12">HU12 - Gestionar información del adoptante</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU12 - Gestionar información del adoptante</td>
+      <td>Como adoptante quiero registrar y actualizar mis datos personales para mantener actualizada mi información en el sistema</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+          <li>El adoptante puede registrar sus datos personales: dirección, teléfono y ocupación.</li>
+          <li>La dirección y el teléfono son obligatorios; si falta alguno, el registro no se guarda y se informa el motivo.</li>
+          <li>El adoptante puede consultar sus datos y actualizarlos con las mismas reglas del registro.</li>
+          <li>Si el adoptante consultado, actualizado o eliminado no existe, se informa que no fue encontrado.</li>
+          <li>No se puede eliminar un adoptante que tenga adopciones, solicitudes de adopción o reseñas registradas.</li>
+          <!-- OPCIONAL: agregar solo si se corrige AdopterService.updateAdopter (ver mensaje):
+          <li>La dirección de un adoptante no se puede modificar mientras tenga una solicitud de adopción pendiente.</li>
+          -->
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td>
+<!-- PEGAR AQUI LA IMAGEN DEL MOCKUP -->
+      </td>
+    </tr>
+  </tbody>
+</table>
+ 
+ 
 <!-- ===================== HU13 · Detalla: Juan David Parrado ===================== -->
 
 <h2 id="hu13">HU13 - Gestionar refugios</h2>
@@ -627,4 +691,36 @@
 </table>
 
 <!-- ===================== HU17 · Detalla: Sebastian Candia ===================== -->
-<!-- PENDIENTE: pegar aquí el bloque de HU17 -->
+<h2 id="hu17">HU17 - Gestionar mensajes</h2>
+<table>
+  <thead>
+    <tr><th>Elemento</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU17 - Gestionar mensajes</td>
+      <td>Como usuario quiero enviar y administrar mensajes con otros usuarios para comunicarme durante el proceso de adopción</td>
+    </tr>
+    <tr>
+      <td>Criterios de aceptación</td>
+      <td>
+        <ul>
+          <li>El usuario puede enviar un mensaje a otro usuario; el mensaje queda asociado a un remitente y a un destinatario, con un contenido y una fecha.</li>
+          <li>El contenido es obligatorio y tanto el remitente como el destinatario deben existir; si algo falla, el mensaje no se envía y se informa el motivo.</li>
+          <li>El remitente y el destinatario no pueden ser el mismo usuario.</li>
+          <li>El usuario puede consultar la lista de mensajes y el detalle de un mensaje.</li>
+          <li>Un mensaje que aún no ha sido leído puede modificarse; uno ya leído no se puede modificar.</li>
+          <li>Un mensaje solo se puede eliminar después de haber sido leído; si no lo ha sido, la operación se rechaza y se informa el motivo.</li>
+          <li>Si el mensaje consultado, actualizado o eliminado no existe, se informa que no fue encontrado.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Mockup</td>
+      <td>
+<!-- PEGAR AQUI LA IMAGEN DEL MOCKUP -->
+      </td>
+    </tr>
+  </tbody>
+</table>
+ 
