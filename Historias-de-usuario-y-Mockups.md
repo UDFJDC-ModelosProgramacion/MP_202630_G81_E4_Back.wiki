@@ -553,8 +553,7 @@
     </tr>
     <tr>
       <td>Mockup</td>
-      <td>
-<!-- PEGAR AQUI LA IMAGEN DEL MOCKUP -->
+      <td> <img src="https://github.com/user-attachments/assets/cc878d7f-c556-4393-b7cc-6f2543175a3b" />
       </td>
     </tr>
   </tbody>
